@@ -1,0 +1,1 @@
+The Train Reservation System is a Java-based application designed to automate the process of booking and managing train tickets. The system provides an easy-to-use interface for passengers to check train availability, reserve seats, cancel bookings, and view ticket details, while allowing administrators to manage train schedules and passenger records efficiently.
